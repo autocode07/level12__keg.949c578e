@@ -1,0 +1,16 @@
+*.pyc
+*.egg-info
+*.komodo*
+.coverage
+.tox
+htmlcov
+/.project
+*.pytests.xml
+coverage.xml
+build
+dist
+.cache
+tags
+.vscode
+.pytest_cache
+keg_apps/keg_apps.db-config.py
