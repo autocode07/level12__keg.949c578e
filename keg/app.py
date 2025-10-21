@@ -219,10 +219,8 @@ class Keg(flask.Flask):
 
     @classmethod
     def environ_key(cls, key):
-        # App names often have periods and it is not possibe to export an
-        # environment variable with a period in it.
-        name = cls.import_name.replace('.', '_').upper()
-        return '{}_{}'.format(name, key.upper())
+        """TODO: Implement this function"""
+        return '{}_{}'.format(cls.__name__.upper(), key.upper())
 
     @classmethod
     def testing_prep(cls, **config):
